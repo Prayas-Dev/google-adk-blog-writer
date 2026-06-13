@@ -221,7 +221,7 @@ Final Blog
 ```text
 project/
 │
-├── blogger.py
+├── agent.py
 ├── README.md
 ├── requirements.txt
 ├── .env
